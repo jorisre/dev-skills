@@ -37,6 +37,7 @@ skills/
         ├── react-component-wrapper.md
         ├── react-no-render-functions.md
         ├── tailwind-class-merging.md
+        ├── tailwind-arbitrary-values.md
         └── code-simplicity.md
 ```
 

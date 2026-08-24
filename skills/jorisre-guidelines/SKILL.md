@@ -85,9 +85,18 @@ Use `cn()` utility only for dynamic class manipulation. Static classes don't nee
 
 ---
 
+### 9. tailwind-arbitrary-values
+**Avoid arbitrary values when a preset exists**
+
+Don't use Tailwind's square-bracket arbitrary values (`p-[16px]`, `bg-[#3b82f6]`) when an equivalent preset already exists in the design scale. Reserve arbitrary values for genuinely one-off cases, and promote repeated ones to theme tokens.
+
+📖 Full rules: [`rules/tailwind-arbitrary-values.md`](rules/tailwind-arbitrary-values.md)
+
+---
+
 ## General Rules
 
-### 9. code-simplicity
+### 10. code-simplicity
 **Readability first, simple and clear code**
 
 Prioritize human readability. Simple and clear code beats clever optimizations. Follow established patterns. Think about the next developer reading your code.
@@ -125,6 +134,7 @@ skills/
     ├── react-component-wrapper.md
     ├── react-no-render-functions.md
     ├── tailwind-class-merging.md
+    ├── tailwind-arbitrary-values.md
     └── code-simplicity.md
 ```
 
@@ -151,6 +161,7 @@ skills/
 
 **CSS & Styling**
 - tailwind-class-merging
+- tailwind-arbitrary-values
 
 **Code Quality**
 - code-simplicity
