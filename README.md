@@ -20,7 +20,7 @@ For a complete list, see [SKILLS_INDEX.md](SKILLS_INDEX.md).
 
 ### jorisre-guidelines
 
-9 coding conventions covering:
+10 coding conventions covering:
 
 **TypeScript (4)**
 - `typescript-style` — Kebab-case files/dirs, framework conventions
@@ -33,8 +33,9 @@ For a complete list, see [SKILLS_INDEX.md](SKILLS_INDEX.md).
 - `react-component-wrapper` — Props extending, `cn()` for className
 - `react-no-render-functions` — Extract components, no render functions
 
-**Styling (1)**
+**Styling (2)**
 - `tailwind-class-merging` — Dynamic classes with `cn()`, CVA for variants
+- `tailwind-arbitrary-values` — Avoid arbitrary values when a Tailwind preset already exists
 
 **General (1)**
 - `code-simplicity` — Readability first, simple and clear code
